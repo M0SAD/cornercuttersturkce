@@ -6,6 +6,18 @@
 
 Menüler, HUD, kariyer modu, çok oyunculu odalar, sürüş okulu ve takım patronu Bud'ın telsiz konuşmaları dahil **4.866 metin** Türkçeye çevrildi.
 
+<p align="center"><a href="https://github.com/M0SAD/cornercuttersturkce/releases/latest/download/CornerCutters_Turkce_Yama_Kurulum.exe"><b>⬇ Türkçe Yamayı İndir (Windows kurulumu)</b></a></p>
+
+## Ekran görüntüleri
+
+<p align="center">
+  <img src="ekran-goruntuleri/ana-menu.jpg" width="49%" alt="Ana menü">
+  <img src="ekran-goruntuleri/yaris-ayarlari.jpg" width="49%" alt="Yarış ayarları">
+</p>
+<p align="center">
+  <img src="ekran-goruntuleri/garaj.jpg" width="98%" alt="Garaj">
+</p>
+
 ## Kurulum
 
 1. [**Releases**](../../releases/latest) sayfasından `CornerCutters_Turkce_Yama_Kurulum.exe` dosyasını indir.
