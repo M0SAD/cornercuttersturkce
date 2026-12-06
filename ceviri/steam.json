@@ -1,0 +1,13 @@
+{
+  "presence.championship": "Şampiyona {round}. yarışı: {track}, tur {lap}/{laps}",
+  "presence.finished": "{track} pistinde bitirdi",
+  "presence.garage": "Garajda",
+  "presence.lesson": "Sürüş okulunda",
+  "presence.menus": "Menülerde",
+  "presence.online": "{track} pistinde arkadaşlarıyla yarışıyor",
+  "presence.practice": "{track} pistinde antrenman yapıyor",
+  "presence.qualifying": "{track} pistinde sıralama turunda",
+  "presence.race": "{track} pistinde yarışıyor, tur {lap}/{laps}",
+  "presence.replay": "Tekrar izliyor",
+  "presence.time_trial": "{track} pistinde zamana karşı"
+}
